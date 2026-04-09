@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+
+  /* Brand Colors — matched to the MK logo */
+  --color-brand-red: #be1e2d;
+  --color-brand-blue: #0072bc;
+  --color-brand-blue-light: #e8f4fc;
+  --color-brand-blue-dark: #005a96;
+  --color-brand-red-light: #fdf2f3;
+
+  /* Neutrals */
+  --color-paper: #fcfcfc;
+  --color-ink: #0a0a0a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-paper text-ink antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+  ::selection {
+    background-color: oklch(from #0072bc l c h / 0.15);
+    color: #0072bc;
+  }
+  #root {
+    overflow-x: hidden;
+  }
+}
